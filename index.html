@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HaMo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: url('assets/background.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            padding-top: 5vh;
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 0 10px white;
+        }
+        h1 {
+            margin-top: 10px;
+            font-size: 2.5em;
+        }
+        .socials {
+            margin-top: 20px;
+        }
+        .socials a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: white;
+            font-size: 1.2em;
+        }
+        #visitor-count {
+            margin-top: 30px;
+            font-size: 1.1em;
+        }
+        .music-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: white;
+            border: none;
+            border-radius: 50%;
+            padding: 15px;
+            box-shadow: 0 0 10px white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="assets/profile.jpg" alt="Profile" class="profile-img">
+        <h1>HaMo</h1>
+        <div class="socials">
+            <a href="https://www.tiktok.com/@hamoo.official_1?_t=ZS-8yWbLMgpNqC&_r=1" target="_blank">TikTok</a>
+            <a href="https://youtube.com/@hamoogaming.?si=g9oxlWXxgwW0CHi6" target="_blank">YouTube</a>
+            <a href="https://www.instagram.com/hamooisnice?igsh=Zzh1MTVlNTY3a3Zr" target="_blank">Instagram</a>
+            <a href="https://discord.gg/X9pheSeHzQ" target="_blank">Discord</a>
+        </div>
+        <div id="visitor-count">👁️ Visitors: 1,248</div>
+    </div>
+
+    <button class="music-btn" onclick="toggleMusic()">🎧</button>
+    <audio id="bg-music" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const music = document.getElementById('bg-music');
+        function toggleMusic() {
+            if (music.paused) {
+                music.play();
+            } else {
+                music.pause();
+            }
+        }
+    </script>
+</body>
+</html>
